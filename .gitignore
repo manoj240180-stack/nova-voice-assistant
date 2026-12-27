@@ -1,0 +1,20 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Nova: the 40 MB speech model is not uploaded (the README explains how to download it)
+app/src/main/assets/model-en-us/
+
+# APK files go on the GitHub Releases page, not in the code
+*.apk

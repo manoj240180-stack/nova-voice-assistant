@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Nova</string>
+    <string name="accessibility_desc">Lets Nova lock the screen, press Home and Back, scroll and tap on screen items by voice.</string>
+</resources>
